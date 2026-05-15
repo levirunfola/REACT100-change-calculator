@@ -1,0 +1,89 @@
+Body {
+    background-color: darkolivegreen;
+}
+#amountDueDiv {
+display: flex;
+flex-direction: column;
+ label {
+  flex: 1;
+   text-align: left;
+ }
+ input {
+  flex: 2;
+   width: 90%;
+   border-radius:10%;
+   border: 5px solid black;
+ }
+}
+#amountGivenDiv {
+display: flex;
+flex-direction: column;
+ label {
+  flex: 1;
+  text-align: left;
+ }
+ input {
+  flex: 2;
+width: 90%;
+border-radius:10%;
+border: 5px solid black;
+ }
+}
+#button-input {
+    display: flex;
+flex-direction:row;
+margin-left: 30%;
+margin-top: 10%;
+}
+#input {
+        display: flex;
+flex-direction: column;
+}
+#text {
+    padding-top: 5%;
+    height: 100px;
+    width: 400px;
+    border-top: 5px solid black;
+    border-radius: 10%;
+    margin-top: 20%;
+    margin-left: 16%;
+}
+#all {
+     display: flex;
+flex-direction:row;
+}
+#header {
+    text-align:center;
+    width: 600px;
+    height: 100px;
+    border-bottom: 10px solid black;
+    border-bottom-left-radius: 30%;
+    border-bottom-right-radius: 10%;
+}
+#bigBody {
+    margin-left: 15%;
+    text-align: center;
+    margin-top: 3%;
+
+}
+#bodyB {
+    border-bottom: 5px solid black;
+    border-right: 5px solid black;
+    border-bottom-left-radius: 20%;
+    border-bottom-right-radius: 10%;
+    height: 550px;
+}
+#calculateChange {
+    margin-left: 5%;
+    height: 50%;
+    margin-top: 12%;
+    background-color: darkgreen;
+    border-radius: 10%;
+}
+#sideBar {
+    border-right: 5px solid black;
+    padding-right: 10%;
+    background-color: rgb(66, 83, 37);
+    height: 800px;
+    padding-top: 5%;
+}
